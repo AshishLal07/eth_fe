@@ -8,9 +8,9 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss(), tsconfigPaths()],
   
   // Base URL for GitHub Pages
-  // If deploying to https://username.github.io/repo-name/, set base to '/repo-name/'
-  // If using custom domain or root pages (https://username.github.io/), use '/'
-  base: mode === 'production' ? '/' : '/',
+  // For project pages: https://username.github.io/repo-name/
+  // The base must match your repository name
+  base: mode === 'production' ? '/eth_fe/' : '/',
   
   // Build optimizations for production
   build: {
