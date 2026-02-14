@@ -1,0 +1,143 @@
+:root {
+  /* ================= BLUE ================= */
+  --blue-100: #cfe2ff;
+  --blue-200: #9ec5fe;
+  --blue-300: #6ea8fe;
+  --blue-400: #3d8bfd;
+  --blue-500: #0d6efd;
+  --blue-600: #0a58ca;
+  --blue-700: #084298;
+  --blue-800: #052c65;
+  --blue-900: #031633;
+
+  /* ================= CYAN ================= */
+  --cyan-100: #cff4fc;
+  --cyan-200: #9eeaf9;
+  --cyan-300: #6edff6;
+  --cyan-400: #3dd5f3;
+  --cyan-500: #0dcaf0;
+  --cyan-600: #0aa2c0;
+  --cyan-700: #087990;
+  --cyan-800: #055160;
+  --cyan-900: #032830;
+
+  /* ================= GRAY ================= */
+  --gray-100: #f8f9fa;
+  --gray-200: #e9ecef;
+  --gray-300: #dee2e6;
+  --gray-400: #ced4da;
+  --gray-500: #adb5bd;
+  --gray-600: #6c757d;
+  --gray-700: #495057;
+  --gray-800: #343a40;
+  --gray-900: #212529;
+
+  /* ================= GREEN ================= */
+  --green-100: #d1e7dd;
+  --green-200: #a3cfbb;
+  --green-300: #75b798;
+  --green-400: #479f76;
+  --green-500: #198754;
+  --green-600: #146c43;
+  --green-700: #0f5132;
+  --green-800: #0a3622;
+  --green-900: #051b11;
+
+  /* ================= YELLOW ================= */
+  --yellow-100: #ffe5d0;
+  --yellow-200: #fecba1;
+  --yellow-300: #feb272;
+  --yellow-400: #fd9843;
+  --yellow-500: #fd7e14;
+  --yellow-600: #ca6510;
+  --yellow-700: #984c0c;
+  --yellow-800: #653208;
+  --yellow-900: #331904;
+
+  /* ================= PINK ================= */
+
+  --pink-100: #f7d6e6;
+  --pink-200: #efadce;
+  --pink-300: #e685b5;
+  --pink-400: #de5c9d;
+  --pink-500: #d63384;
+  --pink-600: #ab296a;
+  --pink-700: #801f4f;
+  --pink-800: #561435;
+  --pink-900: #2b0a1a;
+
+  /* ================= SEMANTIC TOKENS ================= */
+  --primary-900: #324fbe;
+  --primary-800: #4362c6;
+  --primary-700: #5674ce;
+  --primary-600: #6986d5;
+  --primary-500: #7d97dc;
+  --primary-400: #92a8e3;
+  --primary-300: #a7bae9;
+  --primary-200: #bccbef;
+  --primary-100: #d2dcf5;
+  --primary-bg-shade-900: #283f98;
+  --primary-bg-shade-800: #233785;
+  --primary-bg-shade-700: #1e2f72;
+  --primary-bg-shade-600: #19285f;
+  --primary-bg-shade-500: #19285f;
+
+  /* ================= PURPLE ================= */
+
+  --purple-100: #e2d9f3;
+  --purple-200: #c5b3e6;
+  --purple-300: #a98eda;
+  --purple-400: #8c68cd;
+  --purple-500: #6f42c1;
+  --purple-600: #59359a;
+  --purple-700: #432874;
+  --purple-800: #2c1a4d;
+  --purple-900: #160d27;
+
+  /* ================= RED ================= */
+
+  --red-100: #f8d7da;
+  --red-200: #f1aeb5;
+  --red-300: #ea868f;
+  --red-400: #e35d6a;
+  --red-500: #dc3545;
+  --red-600: #b02a37;
+  --red-700: #842029;
+  --red-800: #58151c;
+  --red-900: #2c0b0e;
+
+  /* ================= TEAL ================= */
+
+  --teal-100: #d2f4ea;
+  --teal-200: #a6e9d5;
+  --teal-300: #79dfc1;
+  --teal-400: #4dd4ac;
+  --teal-500: #20c997;
+  --teal-600: #1aa179;
+  --teal-700: #13795b;
+  --teal-800: #0d503c;
+  --teal-900: #06281e;
+
+  /* ================= BLACK ================= */
+  --black-light: #000000;
+  --black-dark: #000000;
+
+  /* ================= TRANSPARENT ================= */
+  --transparent-light: #ffffff00;
+  --transparent-dark: #ffffff00;
+
+  /* ================= WHITE ================= */
+  --white-light: #ffffff;
+  --white-dark: #ffffff;
+
+  --font-sans: 'SF-Pro';
+
+  --sidebar-background: #ffffff;
+  --sidebar-foreground: 240 5.3% 26.1%;
+  --sidebar-primary: 240 5.9% 10%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 240 4.8% 95.9%;
+  --sidebar-accent-foreground: 240 5.9% 10%;
+  --sidebar-border: #ffffff;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+}

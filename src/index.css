@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import './styles/token.css';
+@import './styles/theme.css';
+
+
+@font-face {
+  font-family: 'SF-Pro';
+  src: url(./assets/font/SF-Pro.ttf) format('truetype');
+}
